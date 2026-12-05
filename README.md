@@ -1,4 +1,4 @@
-# Lalo PDF
+# ePDF
 
 Visor, editor y organizador de PDF para **Windows**, inspirado en **Preview** de macOS
 (Electron + pdf.js + pdf-lib).
