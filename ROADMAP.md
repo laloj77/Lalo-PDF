@@ -94,6 +94,11 @@ Este documento contiene la lista completa de características planificadas, prio
 
 ---
 
+- [ ] **Firma de código con SignPath.io (Windows SmartScreen)**
+  - Configurar SignPath.io (plan gratuito open-source) en GitHub Actions para firmar automáticamente el instalador y el portable y evitar el aviso de Windows SmartScreen.
+
+---
+
 ## ⭐ Prioridad 5: Lista de deseos para v2
 
 - [ ] **Revisar OCR**
