@@ -1,6 +1,6 @@
 # ePDF
 
-Visor, editor y organizador de PDF para **Windows**, inspirado en **Preview** de macOS
+Visor, editor y organizador de PDF para **Windows**
 (Electron + pdf.js + pdf-lib).
 
 ## Funciones
