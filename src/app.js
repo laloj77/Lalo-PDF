@@ -187,7 +187,7 @@
       el.pageCount.textContent = '0 páginas';
       if (document.activeElement !== el.zoomLabel) el.zoomLabel.value = '100 %';
       el.emptyState.hidden = false;
-      document.title = 'Lalo PDF';
+      document.title = 'ePDF';
       if (typeof renderRecentFiles === 'function') renderRecentFiles();
       if (typeof renderTabBar === 'function') renderTabBar();
       return;
@@ -211,7 +211,7 @@
     if (document.activeElement !== el.zoomLabel) {
       el.zoomLabel.value = `${Math.round(state.currentScale * 100)} %`;
     }
-    document.title = `${state.dirty ? '● ' : ''}${state.fileName} — Lalo PDF`;
+    document.title = `${state.dirty ? '● ' : ''}${state.fileName} — ePDF`;
   }
 
   function colorInUse() {
@@ -3976,8 +3976,8 @@
     }
     toast(
       info
-        ? `Lalo PDF ${info.version} · Electron ${info.electron}`
-        : 'Lalo PDF',
+        ? `ePDF ${info.version} · Electron ${info.electron}`
+        : 'ePDF',
       4200,
     );
   }

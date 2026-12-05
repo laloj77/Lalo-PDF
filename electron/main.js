@@ -160,13 +160,13 @@ function buildMenu() {
           {
             label: app.name,
             submenu: [
-              { role: 'about', label: 'Acerca de Lalo PDF' },
+              { role: 'about', label: 'Acerca de ePDF' },
               { type: 'separator' },
               { role: 'hide', label: 'Ocultar' },
               { role: 'hideOthers', label: 'Ocultar otros' },
               { role: 'unhide', label: 'Mostrar todo' },
               { type: 'separator' },
-              { role: 'quit', label: 'Salir de Lalo PDF' },
+              { role: 'quit', label: 'Salir de ePDF' },
             ],
           },
         ]
@@ -275,7 +275,7 @@ function buildMenu() {
       label: 'Ayuda',
       submenu: [
         { label: 'Atajos de teclado', click: () => send('shortcuts') },
-        { label: 'Acerca de Lalo PDF', click: () => send('about') },
+        { label: 'Acerca de ePDF', click: () => send('about') },
       ],
     },
   ];
@@ -290,7 +290,7 @@ async function createWindow() {
     minHeight: 620,
     show: false,
     backgroundColor: nativeTheme.shouldUseDarkColors ? TITLEBAR_DARK : '#f2f2f4',
-    title: 'Lalo PDF',
+    title: 'ePDF',
     icon: path.join(__dirname, '../src/icon.png'),
     ...(process.platform === 'win32'
       ? {
@@ -1592,9 +1592,9 @@ ipcMain.handle('pdf:signDigital', async (event, payload) => {
     const pdfDoc = await PDFDocument.load(Buffer.from(pdfBytes));
     pdflibAddPlaceholder({
       pdfDoc,
-      reason: reason || 'Firmado digitalmente con Lalo PDF',
+      reason: reason || 'Firmado digitalmente con ePDF',
       contactInfo: '',
-      name: 'Lalo PDF',
+      name: 'ePDF',
       location: location || '',
     });
     const pdfWithPlaceholder = await pdfDoc.save({ useObjectStreams: false });

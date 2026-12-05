@@ -1,8 +1,8 @@
 {
   "name": "lalo-pdf-converter",
-  "productName": "Lalo PDF",
+  "productName": "ePDF",
   "version": "0.9.4",
-  "description": "Lalo PDF",
+  "description": "ePDF",
   "main": "electron/main.js",
   "author": "Lalo",
   "license": "MIT",
@@ -40,7 +40,7 @@
   },
   "build": {
     "appId": "com.lalo.pdfconverter",
-    "productName": "Lalo PDF",
+    "productName": "ePDF",
     "copyright": "Copyright © 2026 Lalo",
     "directories": {
       "output": "dist",
@@ -99,7 +99,7 @@
         }
       ],
       "icon": "build/icon.ico",
-      "artifactName": "Lalo-PDF-${version}-${arch}.${ext}"
+      "artifactName": "ePDF-${version}-${arch}.${ext}"
     },
     "nsis": {
       "oneClick": false,
@@ -107,10 +107,10 @@
       "allowToChangeInstallationDirectory": true,
       "createDesktopShortcut": true,
       "createStartMenuShortcut": true,
-      "shortcutName": "Lalo PDF"
+      "shortcutName": "ePDF"
     },
     "portable": {
-      "artifactName": "Lalo-PDF-${version}-Portable-${arch}.${ext}"
+      "artifactName": "ePDF-${version}-Portable-${arch}.${ext}"
     },
     "fileAssociations": [
       {
