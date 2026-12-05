@@ -7674,7 +7674,7 @@
     updateToolbarState();
     const versionEl = $('#status-version');
     const updateDot = $('#btn-check-update');
-    const REPO_URL = 'https://github.com/laloj77/Lalo-PDF';
+    const REPO_URL = 'https://github.com/laloj77/ePDF';
 
     versionEl?.addEventListener('click', () => {
       if (window.lalo?.openExternal) window.lalo.openExternal(REPO_URL);
