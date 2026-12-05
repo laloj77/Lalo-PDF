@@ -7,6 +7,13 @@ y el proyecto sigue [Semantic Versioning](https://semver.org/lang/es/).
 
 ## [Sin publicar]
 
+## [0.9.5] - 2026-12-05
+
+### Cambiado
+
+- **Identidad y marca (ePDF):** renombrada la aplicación a **ePDF** en [package.json](package.json), [src/index.html](src/index.html), [electron/main.js](electron/main.js) y [src/app.js](src/app.js).
+- **Nuevo icono:** aplicado el nuevo icono editorial en tonos pastel marrón y rosa ([build/icon.png](build/icon.png), [build/icon.ico](build/icon.ico) y [src/icon.png](src/icon.png)).
+
 ## [0.9.4] - 2026-11-28
 
 ### Añadido
