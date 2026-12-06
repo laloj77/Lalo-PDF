@@ -7,6 +7,13 @@ y el proyecto sigue [Semantic Versioning](https://semver.org/lang/es/).
 
 ## [Sin publicar]
 
+## [0.9.5.1] - 2026-12-06
+
+### Mejorado
+
+- **Icono de ePDF:** refinada la letra `e` con un trazo más redondeado, tono marrón más claro y recortado el margen exterior para que el cristal y la `e` se vean más grandes y legibles.
+- **Repositorio y CI:** renombrado el repositorio a `laloj77/ePDF` (actualizado en [package.json](package.json) y [src/app.js](src/app.js)) y preparado el paso condicional de firma con **SignPath.io** en [.github/workflows/build-windows.yml](.github/workflows/build-windows.yml).
+
 ## [0.9.5] - 2026-12-05
 
 ### Cambiado
